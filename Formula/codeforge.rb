@@ -5,13 +5,13 @@
 class Codeforge < Formula
   desc "A coding agent that works like you, on the Empryo TUI."
   homepage "https://github.com/codeliter/codeforge"
-  version "0.59.0"
+  version "0.60.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/codeliter/codeforge/releases/download/v0.59.0/codeforge_darwin_amd64.tar.gz"
-      sha256 "c167a2e095afa63ccebac9bac0c1cfb9b2a98928344b6c0c21090aa54b454033"
+      url "https://github.com/codeliter/codeforge/releases/download/v0.60.0/codeforge_darwin_amd64.tar.gz"
+      sha256 "4d8f1ff0d4e32a7da56a1213ef33670b17054487d7dad211d48cdc698686d42e"
 
       define_method(:install) do
         bin.install "codeforge"
@@ -20,8 +20,8 @@ class Codeforge < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/codeliter/codeforge/releases/download/v0.59.0/codeforge_darwin_arm64.tar.gz"
-      sha256 "0adbcd612bbbd77d539447c3a3cd7c68faaaa7f9dfbf03d86f02c523ca3c4143"
+      url "https://github.com/codeliter/codeforge/releases/download/v0.60.0/codeforge_darwin_arm64.tar.gz"
+      sha256 "dd3029ed21a714ae51a0d564e152c422469aa4a390ced687d41289101fc72401"
 
       define_method(:install) do
         bin.install "codeforge"
@@ -33,8 +33,8 @@ class Codeforge < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/codeliter/codeforge/releases/download/v0.59.0/codeforge_linux_amd64.tar.gz"
-      sha256 "e12174262b3088942186dbbafccb60a565df857e6490bf3a598695cb4678a442"
+      url "https://github.com/codeliter/codeforge/releases/download/v0.60.0/codeforge_linux_amd64.tar.gz"
+      sha256 "69f9bc836b854bc2d197ffc15c66a3b0e9613d36545478ded1ad326785754d8a"
       define_method(:install) do
         bin.install "codeforge"
         bin.install "codeforge-forms"
@@ -42,8 +42,8 @@ class Codeforge < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/codeliter/codeforge/releases/download/v0.59.0/codeforge_linux_arm64.tar.gz"
-      sha256 "3e22026cf62fd7472594479f4d87d8c5f5c316953a1c582d5868b991fc9d6e31"
+      url "https://github.com/codeliter/codeforge/releases/download/v0.60.0/codeforge_linux_arm64.tar.gz"
+      sha256 "bdd282403d643b8756419d632ff188f077596029945a45c6f55ac225ce25f73a"
       define_method(:install) do
         bin.install "codeforge"
         bin.install "codeforge-forms"
